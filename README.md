@@ -6,6 +6,8 @@
 
 Authentication plugin for IDaaS (Identity as a Service) core SDK, providing Alibaba Cloud EIAM integration for machine-to-machine authentication.
 
+[简体中文](README_zh.md)
+
 ## Features
 
 - **Alibaba Cloud EIAM Integration**: Seamlessly integrates with Alibaba Cloud EIAM service for OAuth2 token generation
@@ -15,11 +17,10 @@ Authentication plugin for IDaaS (Identity as a Service) core SDK, providing Alib
 ## Requirements
 
 - Java >= 8
-- Maven >= 3.6
 
 ## Dependencies
 
-- `idaas-java-core-sdk` >= 0.0.2-beta
+- `idaas-java-core-sdk` >= 0.0.6-beta
 
 ## Installation
 
@@ -31,10 +32,10 @@ Add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>com.cloud-idaas</groupId>
     <artifactId>idaas-java-core-alibabacloud-authentication-plugin</artifactId>
-    <version>0.0.1-beta</version>
+    <version>0.0.2-beta</version>
 </dependency>
 ```
-
+[Latest SDK Version](https://mvnrepository.com/artifact/com.cloud-idaas/idaas-java-core-alibabacloud-authentication-plugin)
 
 ## Quick Start
 
@@ -65,15 +66,20 @@ import com.cloud_idaas.core.factory.IDaaSCredentialProviderFactory;
 import com.cloud_idaas.core.credential.IDaaSCredentialProvider;
 import com.cloud_idaas.core.credential.IDaaSTokenResponse;
 
-// Initialize (automatically loads configuration file)
-IDaaSCredentialProviderFactory.init();
+public class sample {
 
-// Get credential provider
-IDaaSCredentialProvider credentialProvider = IDaaSCredentialProviderFactory.getIDaaSCredentialProvider();
+    public static void main(String[] args) {
 
-// Get access token
-IDaaSTokenResponse tokenResponse = credentialProvider.getBearerToken();
-System.out.println("Access Token: " + tokenResponse.getAccessToken());
+        // Initialize (auto-load configuration file)
+        IDaaSCredentialProviderFactory.init();
+
+        // Get credential provider
+        IDaaSCredentialProvider credentialProvider = IDaaSCredentialProviderFactory.getIDaaSCredentialProvider();
+
+        // Get access token
+        System.out.println(credentialProvider.getBearerToken());
+    }
+}
 ```
 
 ## Configuration Details
@@ -126,6 +132,7 @@ To use this plugin, set the `authnMethod` to `PLUGIN` and specify the plugin nam
     }
 }
 ```
+For more detailed configuration information, please refer to [Configuration Details](https://help.aliyun.com/zh/idaas/eiam/developer-reference/environmental-preparation?spm=a2c4g.11186623.help-menu-111120.d_4_2_2_0_0.17011fb5KPNk5c)
 
 ## Support and Feedback
 
