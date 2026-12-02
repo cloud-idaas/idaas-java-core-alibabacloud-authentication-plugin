@@ -20,7 +20,7 @@ IDaaS（身份即服务）核心 SDK 的认证插件，提供阿里云 EIAM 集�
 
 ## 依赖项
 
-- `idaas-java-core-sdk` >= 0.0.6-beta
+- `idaas-java-core-sdk` >= 0.0.9-beta
 
 ## 安装
 
@@ -32,7 +32,7 @@ IDaaS（身份即服务）核心 SDK 的认证插件，提供阿里云 EIAM 集�
 <dependency>
     <groupId>com.cloud-idaas</groupId>
     <artifactId>idaas-java-core-alibabacloud-authentication-plugin</artifactId>
-    <version>0.0.2-beta</version>
+    <version>0.0.3-beta</version>
 </dependency>
 ```
 [SDK 最新版本](https://mvnrepository.com/artifact/com.cloud-idaas/idaas-java-core-alibabacloud-authentication-plugin)

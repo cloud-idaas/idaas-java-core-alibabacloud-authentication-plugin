@@ -20,7 +20,7 @@ Authentication plugin for IDaaS (Identity as a Service) core SDK, providing Alib
 
 ## Dependencies
 
-- `idaas-java-core-sdk` >= 0.0.6-beta
+- `idaas-java-core-sdk` >= 0.0.9-beta
 
 ## Installation
 
@@ -32,7 +32,7 @@ Add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>com.cloud-idaas</groupId>
     <artifactId>idaas-java-core-alibabacloud-authentication-plugin</artifactId>
-    <version>0.0.2-beta</version>
+    <version>0.0.3-beta</version>
 </dependency>
 ```
 [Latest SDK Version](https://mvnrepository.com/artifact/com.cloud-idaas/idaas-java-core-alibabacloud-authentication-plugin)
